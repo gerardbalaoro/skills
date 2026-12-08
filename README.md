@@ -54,6 +54,10 @@ Configure Gerard's Node project tooling for a new or existing project.
 
 Rules for Git operations: writing commits, naming branches, and writing pull requests.
 
+#### [Testing](skills/engineering/testing/SKILL.md)
+
+Decide which tests are worth keeping, write tests that detect meaningful faults, and verify behavioral changes. Use when implementing features, fixing bugs, writing or reviewing tests, or auditing test suites.
+
 #### [TypeScript Standards](skills/engineering/typescript-standards/SKILL.md)
 
 TypeScript coding standards. Use when writing, refactoring, or reviewing TypeScript or TSX, including types, naming, imports, control flow, errors, module structure, and tests.
@@ -61,10 +65,6 @@ TypeScript coding standards. Use when writing, refactoring, or reviewing TypeScr
 #### [Writing Documentation](skills/engineering/writing-documentation/SKILL.md)
 
 Write, edit, and review technical documentation and code comments. Use to assess documentation needs and keep changes focused on the reader's task.
-
-#### [Writing Tests](skills/engineering/writing-tests/SKILL.md)
-
-Write, refactor, and review tests that catch concrete bugs through real behavior. Use also to assess test value or prune ineffective tests.
 
 ### [General](skills/general/README.md)
 
