@@ -14,9 +14,9 @@
         "compose-commits",
         "gerardify",
         "git-conventions",
+        "testing",
         "typescript-standards",
-        "writing-documentation",
-        "writing-tests"
+        "writing-documentation"
       ]
     },
     {
