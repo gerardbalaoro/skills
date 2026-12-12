@@ -1,7 +1,7 @@
 interface:
   display_name: "Gerardify"
-  short_description: "Configure Gerard's Node project tooling"
-  default_prompt: "Use $gerardify to configure the tooling for this project."
+  short_description: "Set up or migrate projects with Vite+"
+  default_prompt: "Use $gerardify to apply Gerard’s Vite+ setup to the requested project or tools."
 
 policy:
   allow_implicit_invocation: false

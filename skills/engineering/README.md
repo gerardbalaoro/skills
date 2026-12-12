@@ -10,7 +10,7 @@ Compose uncommitted changes, a linear commit range, branch, or PR into logical c
 
 ## [Gerardify](gerardify/SKILL.md)
 
-Configure Gerard's Node project tooling for a new or existing project.
+Set up a new JavaScript or TypeScript project, migrate an existing project to Vite+, or update selected tools.
 
 ## [Git Conventions](git-conventions/SKILL.md)
 
